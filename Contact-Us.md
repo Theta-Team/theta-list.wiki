@@ -4,4 +4,4 @@
 <br>Na, Jonathan - jna6@hawaii.edu
 <br><br>
 ## Organization Contact:
-<br>teamthetahawaii@gmail.com
+teamthetahawaii@gmail.com
