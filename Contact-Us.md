@@ -1,8 +1,8 @@
 Contact Us:
-Brian Logan - blogan7@hawaii.edu
-Brandon Chun - bchun9@hawaii.edu
-Steven Braun - sbraun@hawaii.edu
-Na, Jonathan - jna6@hawaii.edu
-
+<br>Brian Logan - blogan7@hawaii.edu
+<br>Brandon Chun - bchun9@hawaii.edu
+<br>Steven Braun - sbraun@hawaii.edu
+<br>Na, Jonathan - jna6@hawaii.edu
+<br><br>
 Organization Contact:
-teamthetahawaii@gmail.com
+<br>teamthetahawaii@gmail.com
