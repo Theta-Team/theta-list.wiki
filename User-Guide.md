@@ -1,5 +1,3 @@
-# User Guide:
-    
 * You must first have a computer that can run Meteor. 
 * You must first download the github repo from: https://github.com/Theta-Team/theta-list. 
 * Then cd into the github repo and type in “$ meteor npm install” then “$ meteor create myapp” and then “$ meteor run” inside the terminal. 
