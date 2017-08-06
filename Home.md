@@ -1,0 +1,3 @@
+Welcome to the theta-list wiki!
+
+The to do list allows the user to create a to do list to keep track of any task that they need to do. First time users will have to create an account providing a username and password to be able to access the websites feature. Users will have to log in to be able to create a list, which can be removed when a task has been completed or is no longer needed to be done. Tasks are only available to the user who created them and cannot be viewed or deleted by any other user of the website. To ensure privacy, be sure to log out when the application is not in use, as mentioned previously, users will not be able to see items if logged in.
