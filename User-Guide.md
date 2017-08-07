@@ -5,3 +5,17 @@
 * You should be able to see the website, then click on the top right corner to log in, but first by creating an account. After creating an account you should be able to add a task to the to do list and view it. You should also be free to delete or edit a task, only if your logged into the proper account. 
 
 ## **Step-by-step Screenshots**
+
+### How to start meteor:
+After installing Meteor, go to the directory the project is located in and type “meteor”. You may need to update or install some packages but don’t worry, Meteor will let you know what packages are missing.
+[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/]]
+ 
+Meteor will give an indicator stating that the app is running.
+[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/]]
+
+When inputting “localhost:3000” into the browser URL, it should come up like this.
+[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/loginscreen.PNG]]
+
+Once you create an account, you can start making tasks and there’s even an option to make those tasks public or private.
+[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/loggedinscreen.PNG]]
+
