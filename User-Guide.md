@@ -19,7 +19,7 @@ When inputting “localhost:3000” into the browser URL, it should come up like
 
 [[https://github.com/Theta-Team/theta-list/blob/master/screenshots/loginscreen.PNG]]
 
-Once you create an account, you can start making tasks and there’s even an option to make those tasks public or private.
+Once you create an account, you can start making tasks. There’s even an option to make those tasks public or private.
 
 [[https://github.com/Theta-Team/theta-list/blob/master/screenshots/loggedinscreen.PNG]]
 
