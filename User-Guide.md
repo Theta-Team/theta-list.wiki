@@ -8,10 +8,10 @@
 
 ### How to start meteor:
 After installing Meteor, go to the directory the project is located in and type “meteor”. You may need to update or install some packages but don’t worry, Meteor will let you know what packages are missing.
-[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/]]
+[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/meteorstartup.PNG]]
  
 Meteor will give an indicator stating that the app is running.
-[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/]]
+[[https://github.com/Theta-Team/theta-list/blob/master/screenshots/meteorstartup2.PNG]]
 
 When inputting “localhost:3000” into the browser URL, it should come up like this.
 [[https://github.com/Theta-Team/theta-list/blob/master/screenshots/loginscreen.PNG]]
